@@ -28,6 +28,10 @@ npx skills add galnaaman/twenty-crm
 
 ## Usage
 
+**For Opereo.ai Ecosystem:**
+This skill is used by the Opereo platform to deploy and configure Twenty CRM instances for white-glove clients. It includes the `setup-workspace.js` automation script to configure the CRM as an OpenClaw mission control.
+
+**General Usage:**
 Once installed, describe a Twenty CRM task and the skill activates automatically. Examples:
 
 - *"Set up Twenty CRM for a client on a DigitalOcean VPS"*
